@@ -61,7 +61,7 @@ For symmetric activated random walk, we derive several consequences of convergen
 
 Start with an empty box, add a particle at a uniformly chosen site, wait for activity to cease and repeat. Alternatively, put all the particles at the origin of the infinite lattice and let them spread. In the first experiment the natural observable is the number of particles retained per site. In the second it is the number of particles per site visited. A third density is defined without a boundary, by the transition between fixation and sustained activity for a spatially homogeneous input.
 
-The question of whether driving selects a critical state goes back to Bak, Tang and Wiesenfeld~\cite{BTW}. The three experiments above are specific to activated random walk (ARW). The distinction between models matters even for the density question~\cite{FLW}. For ARW on the line, Hoffman, Johnson and Junge~\cite{HJJ,Hockey} established the density identification and the driven mass curve. See also Forien~\cite{Forien} and Hoffman, Johnson, Junge and Meisel~\cite{SOC}. Levine and Silvestri~\cite{LS} formulate separate conjectures about the macroscopic density, the geometry of the aggregate and the local distribution.
+The question of whether driving selects a critical state goes back to Bak, Tang and Wiesenfeld~\cite{BTW}. The three experiments above are specific to activated random walk (ARW). The distinction between models matters even for the density question~\cite{FLW}. For ARW on the line, Hoffman, Johnson and Junge~\cite{HJJ,Hockey} established the density identification and the driven mass curve. See also Forien~\cite{Forien} and Hoffman, Johnson, Junge and Meisel~\cite{SOC}. Hoffman, Johnson, Junge and Meisel also proved cutoff for the driven chain on intervals~\cite[Theorem~1.1]{Cutoff}, and Johnson, Junge and Meisel~\cite{JJM} proved that in the stationary state on an interval of length $n$ every subinterval down to size $\log n$ has density near the critical value. The mixing of the driven chain on wired cubes is studied in~\cite{Wired}. Levine and Silvestri~\cite{LS} formulate separate conjectures about the macroscopic density, the geometry of the aggregate and the local distribution.
 
 We give a reduction of the first two questions to the stationary density on cubes. The convergence of that density to $\rc$ is proved in~\cite{Cube}; the argument there uses the geometry of the cube and says nothing directly about other finite sets, about the aggregate of a point source or about distributed input, which are the subject of Sections~\ref{sec:finite}--\ref{sec:quad}. A third question is how soon a chain at the correct density resembles a stationary sample. On a high-dimensional cube a few sites near the intersection of three faces retain information about the initial condition long after the mass fraction has approached its limit.
 
@@ -665,61 +665,51 @@ was used.
 \begin{thebibliography}{99}
 \bibitem{AFG} A. Asselah, N. Forien and A. Gaudillière,
 \emph{The critical density for activated random walks is always less than 1}, \arxiv{2210.04779}.
-
 \bibitem{BTW} P. Bak, C. Tang and K. Wiesenfeld,
 \emph{Self-organized criticality: An explanation of the $1/f$ noise},
 Physical Review Letters 59 (1987), 381--384. \doi{10.1103/PhysRevLett.59.381}.
-
 \bibitem{BS} A. Bristiel and J. Salez,
 \emph{Separation cutoff for activated random walks}, \arxiv{2209.03274}.
-
 \bibitem{Cairns} H. Cairns,
 \emph{Note about the existence and essential uniqueness of quadrature domains}, \arxiv{2405.00737}.
-
 \bibitem{FLW} A. Fey, L. Levine and D. B. Wilson,
 \emph{The approach to criticality in sandpiles}, \arxiv{1001.3401}.
-
 \bibitem{Forien} N. Forien,
 \emph{A new proof of superadditivity and of the density conjecture for activated random walks on the line}, \arxiv{2502.02579}.
-
 \bibitem{HJJ} C. Hoffman, T. Johnson and M. Junge,
 \emph{The density conjecture for activated random walk}, \arxiv{2406.01731}.
-
 \bibitem{Hockey} C. Hoffman, T. Johnson and M. Junge,
 \emph{The hockey-stick conjecture for activated random walk}, \arxiv{2411.02541}.
-
 \bibitem{SOC} C. Hoffman, T. Johnson, M. Junge and J. Meisel,
 \emph{Activated random walk exhibits self-organized criticality}, \arxiv{2605.00207}.
-
+\bibitem{Cutoff} C. Hoffman, T. Johnson, M. Junge and J. Meisel,
+\emph{Cutoff for activated random walk}, \arxiv{2501.17938}.
+\bibitem{JJM} T. Johnson, M. Junge and J. Meisel,
+\emph{Stationary activated random walk: regularity, heavy tails, and remixing}, \arxiv{2609.31843}.
 \bibitem{LL} L. Levine and F. Liang,
 \emph{Exact sampling and fast mixing of activated random walk}, \arxiv{2110.14008}.
-
-\bibitem{LP} L. Levine and Y. Peres,
-\emph{Scaling limits for internal aggregation models with multiple sources}, \arxiv{0712.3378}.
-
 \bibitem{LS} L. Levine and V. Silvestri,
 \emph{Universality conjectures for activated random walk},
 Probability Surveys 21 (2024), 1--27. \doi{10.1214/24-PS25}.
-
+\bibitem{LP} L. Levine and Y. Peres,
+\emph{Scaling limits for internal aggregation models with multiple sources}, \arxiv{0712.3378}.
 \bibitem{Meisel} J. Meisel,
 \emph{Self-organized criticality in biased activated random walk}, doctoral dissertation, City University of New York (2026). \href{https://academicworks.cuny.edu/gc_etds/6881/}{CUNY Academic Works, 6881}.
-
 \bibitem{Rolla} L. T. Rolla,
 \emph{Activated random walks on $\Z^d$}, \arxiv{1906.05037}.
-
 \bibitem{Det} Y. Shmalo,
 \emph{A determinant comparison for activated random walk stationary laws, with conditional incompressibility in one dimension and near full occupancy in all dimensions},
 Zenodo (2026). \doi{10.5281/zenodo.24995811}.
-
+\bibitem{Wired} Y. Shmalo,
+\emph{Mixing of activated random walk on wired cubes},
+Zenodo (2026). \doi{10.5281/zenodo.25157903}.
 \bibitem{Cube} Y. Shmalo,
 \emph{The density and hockey-stick limits for activated random walk on lattice cubes},
 Zenodo (2026). \doi{10.5281/zenodo.25144946}.
 \bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026.
 \url{https://github.com/yspennstate/math-brain-public}.
-
 \bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical
 research}, October 2026. \url{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}.
-
 \bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026.
 \url{https://github.com/yspennstate/brain-framework-public}.
 \end{thebibliography}
