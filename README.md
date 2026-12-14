@@ -11,3 +11,5 @@ For symmetric activated random walk, we derive several consequences of convergen
 - `finite_check.txt`: its output.
 
 The stationary cube limit used as an input is proved in Y. Shmalo, *The density and hockey-stick limits for activated random walk on lattice cubes*, Zenodo (2026), https://doi.org/10.5281/zenodo.25144946.
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25151397 (all versions); current version https://doi.org/10.5281/zenodo.25160414
